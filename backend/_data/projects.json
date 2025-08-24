@@ -1,0 +1,179 @@
+[
+  {
+    "title": "E-Commerce Platform",
+    "description": "A full-stack e-commerce platform built with React, Node.js, and MongoDB. Features include user authentication, product catalog, shopping cart, payment integration, and admin dashboard.",
+    "shortDescription": "Full-stack e-commerce platform with modern features",
+    "technologies": ["React", "Node.js", "MongoDB", "Express", "Stripe", "JWT"],
+    "category": "Web App",
+    "status": "Completed",
+    "featured": true,
+    "isPublic": true,
+    "links": {
+      "github": "https://github.com/username/ecommerce-platform",
+      "demo": "https://ecommerce-demo.vercel.app"
+    },
+    "startDate": "2023-01-15",
+    "endDate": "2023-04-20",
+    "teamSize": 3,
+    "role": "Full Stack Developer",
+    "images": [
+      {
+        "url": "/uploads/projects/ecommerce-1.jpg",
+        "alt": "E-commerce platform homepage",
+        "caption": "Homepage with product showcase"
+      },
+      {
+        "url": "/uploads/projects/ecommerce-2.jpg",
+        "alt": "E-commerce admin dashboard",
+        "caption": "Admin dashboard for product management"
+      }
+    ],
+    "challenges": [
+      "Implementing secure payment processing",
+      "Optimizing database queries for large product catalogs",
+      "Creating responsive design for mobile devices"
+    ],
+    "solutions": [
+      "Used Stripe's secure payment API with proper validation",
+      "Implemented database indexing and query optimization",
+      "Applied mobile-first responsive design principles"
+    ],
+    "learnings": [
+      "Advanced React state management patterns",
+      "Payment gateway integration best practices",
+      "Database performance optimization techniques"
+    ],
+    "metrics": {
+      "users": 500,
+      "performance": "95% page load speed improvement",
+      "conversion": "15% increase in sales conversion"
+    },
+    "tags": ["React", "E-commerce", "Full Stack", "Stripe", "MongoDB"]
+  },
+  {
+    "title": "Task Management App",
+    "description": "A collaborative task management application with real-time updates, team collaboration features, and project tracking capabilities.",
+    "shortDescription": "Collaborative task management with real-time features",
+    "technologies": ["Vue.js", "Socket.io", "Node.js", "PostgreSQL", "Redis"],
+    "category": "Web App",
+    "status": "Completed",
+    "featured": true,
+    "isPublic": true,
+    "links": {
+      "github": "https://github.com/username/task-manager",
+      "demo": "https://taskmanager-demo.netlify.app"
+    },
+    "startDate": "2023-05-01",
+    "endDate": "2023-07-15",
+    "teamSize": 2,
+    "role": "Frontend Developer",
+    "images": [
+      {
+        "url": "/uploads/projects/taskmanager-1.jpg",
+        "alt": "Task management dashboard",
+        "caption": "Main dashboard with task overview"
+      }
+    ],
+    "challenges": [
+      "Implementing real-time synchronization",
+      "Managing complex state across multiple components"
+    ],
+    "solutions": [
+      "Used Socket.io for real-time updates",
+      "Implemented centralized state management with Vuex"
+    ],
+    "learnings": [
+      "Real-time application architecture",
+      "Vue.js advanced patterns and best practices"
+    ],
+    "metrics": {
+      "users": 200,
+      "performance": "Real-time updates under 100ms",
+      "productivity": "40% improvement in team productivity"
+    },
+    "tags": ["Vue.js", "Real-time", "Collaboration", "Socket.io"]
+  },
+  {
+    "title": "Weather Mobile App",
+    "description": "A cross-platform mobile application that provides weather forecasts, alerts, and location-based weather information.",
+    "shortDescription": "Cross-platform weather app with forecasts",
+    "technologies": ["React Native", "TypeScript", "Redux", "OpenWeather API"],
+    "category": "Mobile",
+    "status": "Completed",
+    "featured": false,
+    "isPublic": true,
+    "links": {
+      "github": "https://github.com/username/weather-app"
+    },
+    "startDate": "2023-08-01",
+    "endDate": "2023-09-30",
+    "teamSize": 1,
+    "role": "Mobile Developer",
+    "images": [
+      {
+        "url": "/uploads/projects/weather-1.jpg",
+        "alt": "Weather app interface",
+        "caption": "Clean weather interface with forecast"
+      }
+    ],
+    "challenges": [
+      "Handling offline functionality",
+      "Cross-platform compatibility"
+    ],
+    "solutions": [
+      "Implemented local storage for offline data",
+      "Used React Native for cross-platform development"
+    ],
+    "learnings": [
+      "Mobile app development best practices",
+      "API integration and data caching strategies"
+    ],
+    "metrics": {
+      "downloads": 1000,
+      "rating": "4.5/5 stars",
+      "performance": "Offline functionality 99% reliable"
+    },
+    "tags": ["React Native", "Mobile", "Weather", "API Integration"]
+  },
+  {
+    "title": "Data Analytics Dashboard",
+    "description": "A comprehensive analytics dashboard for visualizing business metrics and KPIs with interactive charts and real-time data updates.",
+    "shortDescription": "Business analytics dashboard with interactive charts",
+    "technologies": ["Angular", "D3.js", "Python", "FastAPI", "PostgreSQL"],
+    "category": "Web App",
+    "status": "In Progress",
+    "featured": true,
+    "isPublic": false,
+    "links": {
+      "github": "https://github.com/username/analytics-dashboard"
+    },
+    "startDate": "2023-10-01",
+    "teamSize": 4,
+    "role": "Frontend Lead",
+    "images": [
+      {
+        "url": "/uploads/projects/analytics-1.jpg",
+        "alt": "Analytics dashboard",
+        "caption": "Interactive charts and data visualization"
+      }
+    ],
+    "challenges": [
+      "Processing large datasets efficiently",
+      "Creating responsive data visualizations"
+    ],
+    "solutions": [
+      "Implemented data pagination and lazy loading",
+      "Used D3.js for scalable visualizations"
+    ],
+    "learnings": [
+      "Data visualization best practices",
+      "Performance optimization for large datasets"
+    ],
+    "metrics": {
+      "dataPoints": 1000000,
+      "performance": "Sub-second query response time",
+      "adoption": "Used by 50+ business analysts"
+    },
+    "tags": ["Angular", "D3.js", "Analytics", "Data Visualization", "Python"]
+  }
+]

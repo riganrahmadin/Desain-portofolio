@@ -1,0 +1,184 @@
+[
+  {
+    "title": "JavaScript",
+    "category": "Programming Languages",
+    "level": "Expert",
+    "proficiency": 95,
+    "yearsOfExperience": 5,
+    "description": "Extensive experience in modern JavaScript (ES6+), including async/await, destructuring, modules, and advanced concepts.",
+    "technologies": [
+      {"name": "ES6+", "category": "Frontend", "proficiency": "Expert"},
+      {"name": "TypeScript", "category": "Frontend", "proficiency": "Advanced"},
+      {"name": "Node.js", "category": "Backend", "proficiency": "Advanced"},
+      {"name": "Vanilla JS", "category": "Frontend", "proficiency": "Expert"}
+    ],
+    "isFeatured": true,
+    "isActive": true,
+    "icon": "fab fa-js-square",
+    "color": "#F7DF1E",
+    "certifications": [
+      {
+        "name": "JavaScript Algorithms and Data Structures",
+        "issuer": "freeCodeCamp",
+        "date": "2022-03-15",
+        "url": "https://freecodecamp.org/certification"
+      }
+    ],
+    "resources": [
+      {
+        "title": "MDN JavaScript Guide",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+        "type": "Documentation"
+      }
+    ]
+  },
+  {
+    "title": "React",
+    "category": "Frontend Development",
+    "level": "Advanced",
+    "proficiency": 90,
+    "yearsOfExperience": 4,
+    "description": "Deep understanding of React ecosystem including hooks, context, state management, and performance optimization.",
+    "technologies": [
+      {"name": "React Hooks", "category": "Frontend", "proficiency": "Expert"},
+      {"name": "Redux", "category": "Frontend", "proficiency": "Advanced"},
+      {"name": "Context API", "category": "Frontend", "proficiency": "Advanced"},
+      {"name": "React Router", "category": "Frontend", "proficiency": "Advanced"},
+      {"name": "Next.js", "category": "Frontend", "proficiency": "Advanced"}
+    ],
+    "isFeatured": true,
+    "isActive": true,
+    "icon": "fab fa-react",
+    "color": "#61DAFB",
+    "certifications": [],
+    "resources": [
+      {
+        "title": "React Official Documentation",
+        "url": "https://react.dev",
+        "type": "Documentation"
+      }
+    ]
+  },
+  {
+    "title": "Node.js",
+    "category": "Backend Development",
+    "level": "Advanced",
+    "proficiency": 85,
+    "yearsOfExperience": 3,
+    "description": "Proficient in building scalable backend applications with Node.js, Express, and various databases.",
+    "technologies": [
+      {"name": "Express.js", "category": "Backend", "proficiency": "Expert"},
+      {"name": "Fastify", "category": "Backend", "proficiency": "Advanced"},
+      {"name": "MongoDB", "category": "Database", "proficiency": "Advanced"},
+      {"name": "PostgreSQL", "category": "Database", "proficiency": "Advanced"},
+      {"name": "JWT", "category": "Backend", "proficiency": "Advanced"}
+    ],
+    "isFeatured": true,
+    "isActive": true,
+    "icon": "fab fa-node-js",
+    "color": "#339933",
+    "certifications": [],
+    "resources": []
+  },
+  {
+    "title": "MongoDB",
+    "category": "Database",
+    "level": "Advanced",
+    "proficiency": 80,
+    "yearsOfExperience": 3,
+    "description": "Experience with MongoDB for NoSQL database design, aggregation pipelines, and performance optimization.",
+    "technologies": [
+      {"name": "Mongoose", "category": "Database", "proficiency": "Advanced"},
+      {"name": "Aggregation", "category": "Database", "proficiency": "Advanced"},
+      {"name": "Indexing", "category": "Database", "proficiency": "Intermediate"},
+      {"name": "Replica Sets", "category": "Database", "proficiency": "Intermediate"}
+    ],
+    "isFeatured": false,
+    "isActive": true,
+    "icon": "fas fa-database",
+    "color": "#47A248",
+    "certifications": [],
+    "resources": []
+  },
+  {
+    "title": "Python",
+    "category": "Programming Languages",
+    "level": "Intermediate",
+    "proficiency": 75,
+    "yearsOfExperience": 2,
+    "description": "Solid foundation in Python for web development, data analysis, and automation scripts.",
+    "technologies": [
+      {"name": "Django", "category": "Backend", "proficiency": "Intermediate"},
+      {"name": "FastAPI", "category": "Backend", "proficiency": "Intermediate"},
+      {"name": "Pandas", "category": "Other", "proficiency": "Intermediate"},
+       {"name": "NumPy", "category": "Other", "proficiency": "Intermediate"},
+      {"name": "Requests", "category": "Backend", "proficiency": "Advanced"}
+    ],
+    "isFeatured": false,
+    "isActive": true,
+    "icon": "fab fa-python",
+    "color": "#3776AB",
+    "certifications": [],
+    "resources": []
+  },
+  {
+    "title": "Docker",
+    "category": "DevOps",
+    "level": "Intermediate",
+    "proficiency": 70,
+    "yearsOfExperience": 2,
+    "description": "Experience with containerization using Docker for development and deployment workflows.",
+    "technologies": [
+      {"name": "Docker Compose", "category": "DevOps", "proficiency": "Intermediate"},
+      {"name": "Dockerfile", "category": "DevOps", "proficiency": "Intermediate"},
+      {"name": "Container Orchestration", "category": "DevOps", "proficiency": "Beginner"}
+    ],
+    "isFeatured": false,
+    "isActive": true,
+    "icon": "fab fa-docker",
+    "color": "#2496ED",
+    "certifications": [],
+    "resources": []
+  },
+  {
+    "title": "Git",
+    "category": "Tools & Software",
+    "level": "Advanced",
+    "proficiency": 85,
+    "yearsOfExperience": 4,
+    "description": "Proficient in Git version control, branching strategies, and collaborative development workflows.",
+    "technologies": [
+      {"name": "GitHub", "category": "DevOps", "proficiency": "Advanced"},
+       {"name": "GitLab", "category": "DevOps", "proficiency": "Advanced"},
+       {"name": "Branching", "category": "DevOps", "proficiency": "Advanced"},
+       {"name": "Merging", "category": "DevOps", "proficiency": "Advanced"},
+       {"name": "Rebasing", "category": "DevOps", "proficiency": "Advanced"}
+    ],
+    "isFeatured": false,
+    "isActive": true,
+    "icon": "fab fa-git-alt",
+    "color": "#F05032",
+    "certifications": [],
+    "resources": []
+  },
+  {
+    "title": "AWS",
+    "category": "DevOps",
+    "level": "Beginner",
+    "proficiency": 60,
+    "yearsOfExperience": 1,
+    "description": "Basic knowledge of AWS services including EC2, S3, and Lambda for cloud deployment.",
+    "technologies": [
+      {"name": "EC2", "category": "DevOps", "proficiency": "Beginner"},
+       {"name": "S3", "category": "DevOps", "proficiency": "Beginner"},
+       {"name": "Lambda", "category": "DevOps", "proficiency": "Beginner"},
+       {"name": "CloudFormation", "category": "DevOps", "proficiency": "Beginner"}
+    ],
+    "isFeatured": false,
+    "isActive": true,
+    "icon": "fab fa-aws",
+    "color": "#FF9900",
+    "certifications": [],
+    "resources": []
+  }
+]

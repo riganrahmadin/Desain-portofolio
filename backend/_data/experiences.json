@@ -1,0 +1,164 @@
+[
+  {
+    "title": "Senior Full Stack Developer",
+    "company": "Tech Solutions Inc.",
+    "location": {
+      "city": "Jakarta",
+      "country": "Indonesia",
+      "remote": false
+    },
+    "employmentType": "Full-time",
+    "startDate": "2022-06-01",
+    "endDate": null,
+    "current": true,
+    "description": "Leading development of web applications using modern technologies. Responsible for architecture decisions, code reviews, and mentoring junior developers.",
+    "responsibilities": [
+      "Lead development of client-facing web applications",
+      "Architect scalable backend systems using Node.js and MongoDB",
+      "Implement CI/CD pipelines for automated deployment",
+      "Mentor junior developers and conduct code reviews",
+      "Collaborate with product managers and designers on feature planning"
+    ],
+    "achievements": [
+      "Reduced application load time by 40% through performance optimization",
+      "Successfully delivered 5 major projects on time and within budget",
+      "Implemented automated testing that increased code coverage to 85%",
+      "Led migration from legacy system to modern React-based architecture"
+    ],
+    "technologies": [
+      {"name": "React", "category": "Frontend", "proficiency": "Expert"},
+      {"name": "Node.js", "category": "Backend", "proficiency": "Advanced"},
+      {"name": "MongoDB", "category": "Database", "proficiency": "Advanced"},
+      {"name": "AWS", "category": "DevOps", "proficiency": "Intermediate"},
+      {"name": "Docker", "category": "DevOps", "proficiency": "Advanced"},
+      {"name": "TypeScript", "category": "Frontend", "proficiency": "Advanced"}
+    ],
+    "skills": [],
+    "projects": [],
+    "isFeatured": true,
+    "isPublic": true,
+    "companyWebsite": "https://techsolutions.com",
+    "companyLogo": "/uploads/companies/techsolutions-logo.png"
+  },
+  {
+    "title": "Full Stack Developer",
+    "company": "Digital Agency Pro",
+    "location": {
+      "city": "Bandung",
+      "country": "Indonesia",
+      "remote": false
+    },
+    "employmentType": "Full-time",
+    "startDate": "2020-03-15",
+    "endDate": "2022-05-31",
+    "current": false,
+    "description": "Developed and maintained web applications for various clients. Worked on both frontend and backend development using modern JavaScript frameworks.",
+    "responsibilities": [
+      "Develop responsive web applications using React and Vue.js",
+      "Build RESTful APIs using Node.js and Express",
+      "Integrate third-party services and payment gateways",
+      "Optimize applications for performance and SEO",
+      "Collaborate with design team to implement pixel-perfect UIs"
+    ],
+    "achievements": [
+      "Delivered 15+ client projects with 100% client satisfaction",
+      "Reduced development time by 30% through reusable component library",
+      "Implemented responsive design that increased mobile traffic by 50%",
+      "Successfully integrated complex payment systems for e-commerce clients"
+    ],
+    "technologies": [
+      {"name": "React", "category": "Frontend", "proficiency": "Advanced"},
+      {"name": "Vue.js", "category": "Frontend", "proficiency": "Advanced"},
+      {"name": "Node.js", "category": "Backend", "proficiency": "Advanced"},
+      {"name": "Express", "category": "Backend", "proficiency": "Expert"},
+      {"name": "MySQL", "category": "Database", "proficiency": "Intermediate"},
+      {"name": "MongoDB", "category": "Database", "proficiency": "Intermediate"}
+    ],
+    "skills": [],
+    "projects": [],
+    "isFeatured": true,
+    "isPublic": true,
+    "companyWebsite": "https://digitalagencypro.com",
+    "companyLogo": "/uploads/companies/digitalagency-logo.png"
+  },
+  {
+    "title": "Frontend Developer",
+    "company": "StartupXYZ",
+    "location": {
+      "remote": true
+    },
+    "employmentType": "Contract",
+    "startDate": "2019-08-01",
+    "endDate": "2020-02-28",
+    "isCurrent": false,
+    "description": "Focused on frontend development for a fintech startup. Built user interfaces for web and mobile applications with emphasis on user experience.",
+    "responsibilities": [
+      "Develop user interfaces using React and React Native",
+      "Implement state management using Redux",
+      "Create reusable UI components and design systems",
+      "Optimize applications for performance and accessibility",
+      "Work closely with UX/UI designers to implement designs"
+    ],
+    "achievements": [
+      "Built mobile app that gained 10,000+ downloads in first month",
+      "Improved user engagement by 25% through UI/UX improvements",
+      "Created component library used across multiple projects",
+      "Implemented accessibility features meeting WCAG 2.1 standards"
+    ],
+    "technologies": [
+      {"name": "React", "category": "Frontend", "proficiency": "Advanced"},
+      {"name": "React Native", "category": "Frontend", "proficiency": "Advanced"},
+      {"name": "Redux", "category": "Frontend", "proficiency": "Advanced"},
+      {"name": "JavaScript", "category": "Frontend", "proficiency": "Advanced"},
+      {"name": "CSS3", "category": "Frontend", "proficiency": "Advanced"},
+      {"name": "HTML5", "category": "Frontend", "proficiency": "Advanced"}
+    ],
+    "skills": [],
+    "projects": [],
+    "isFeatured": false,
+    "isPublic": true,
+    "companyWebsite": "https://startupxyz.com",
+    "companyLogo": "/uploads/companies/startupxyz-logo.png"
+  },
+  {
+    "title": "Junior Web Developer",
+    "company": "WebDev Studio",
+    "location": {
+      "city": "Surabaya",
+      "country": "Indonesia",
+      "remote": false
+    },
+    "employmentType": "Full-time",
+    "startDate": "2018-01-15",
+    "endDate": "2019-07-31",
+    "isCurrent": false,
+    "description": "Started career as junior developer working on various web projects. Gained experience in both frontend and backend technologies.",
+    "responsibilities": [
+      "Develop websites using HTML, CSS, and JavaScript",
+      "Build WordPress themes and plugins",
+      "Assist in backend development using PHP and MySQL",
+      "Perform website maintenance and bug fixes",
+      "Learn and implement new technologies under senior guidance"
+    ],
+    "achievements": [
+      "Successfully completed 20+ website projects",
+      "Learned React and modern JavaScript frameworks",
+      "Improved website loading speed by 35% through optimization",
+      "Contributed to team's coding standards and best practices"
+    ],
+    "technologies": [
+      {"name": "HTML5", "category": "Frontend", "proficiency": "Intermediate"},
+      {"name": "CSS3", "category": "Frontend", "proficiency": "Intermediate"},
+      {"name": "JavaScript", "category": "Frontend", "proficiency": "Beginner"},
+      {"name": "PHP", "category": "Backend", "proficiency": "Intermediate"},
+      {"name": "WordPress", "category": "Other", "proficiency": "Intermediate"},
+      {"name": "MySQL", "category": "Database", "proficiency": "Intermediate"}
+    ],
+    "skills": [],
+    "projects": [],
+    "isFeatured": false,
+    "isPublic": true,
+    "companyWebsite": "https://webdevstudio.com",
+    "companyLogo": "/uploads/companies/webdevstudio-logo.png"
+  }
+]
